@@ -7,7 +7,7 @@ This repository uses VitePress for the documentation site. The current docs are 
 - Locales live under `docs/en/` and `docs/zh/` with mirrored paths and filenames.
 - Main sections (nav + sidebar) are:
   - Guides: getting-started, use-cases, interaction, sessions, ides, integrations
-  - Customization: mcp, skills, agents, print-mode, wire-mode
+  - Customization: mcp, skills, agents, agent-harness, print-mode, wire-mode
   - Configuration: config-files, providers, overrides, env-vars, data-locations
   - Reference: kimi-command, kimi-acp, kimi-mcp, slash-commands, keyboard, tools, exit-codes
   - FAQ: setup, interaction, acp, mcp, print-wire, updates
