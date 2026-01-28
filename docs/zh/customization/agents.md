@@ -1,6 +1,7 @@
 # Agent 与子 Agent
 
 Agent 定义了 AI 的行为方式，包括系统提示词、可用工具和子 Agent。你可以使用内置 Agent，也可以创建自定义 Agent。
+如果你需要更深入的 Agent 运行框架审计（系统提示词、工具定义、审批与安全护栏等），请参见 [Agent 运行框架](./agent-harness.md)。
 
 ## 内置 Agent
 

@@ -1,6 +1,6 @@
 # Agents and Subagents
 
-An agent defines the AI's behavior, including system prompts, available tools, and subagents. You can use built-in agents or create custom agents.
+An agent defines the AI's behavior, including system prompts, available tools, and subagents. You can use built-in agents or create custom agents. For a deeper audit of the agent harness (system prompts, tool definitions, approvals, and guardrails), see [Agent harness](./agent-harness.md).
 
 ## Built-in agents
 
